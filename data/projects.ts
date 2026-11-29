@@ -21,9 +21,51 @@ export interface Project {
   screenshots: { src: string; alt: Localized<string> }[];
   /** Sin link cuando el repositorio es privado. */
   gitHubLink?: string;
+  /** Solo para lo que está publicado en npm. */
+  npmLink?: string;
 }
 
 export const projectData: Project[] = [
+  {
+    slug: "farol-ui",
+    title: "Farol UI",
+    summary: {
+      en: "Open source React component library in blue, accessible and with light and dark mode. Published on npm; this site is built with it.",
+      es: "Librería de componentes React de código abierto, accesible y con modo claro y oscuro. Publicada en npm; este sitio está hecho con ella.",
+    },
+    stack: ["React", "TypeScript", "CSS Modules", "Vitest", "Storybook"],
+    gitHubLink: "https://github.com/BiancaArtola/farol-ui",
+    npmLink: "https://www.npmjs.com/package/farol-ui",
+    caseStudy: {
+      problem: {
+        en: "My side projects kept rebuilding the same buttons, tables and dialogs, each with slightly different styles and accessibility gaps.",
+        es: "Mis proyectos personales volvían a armar los mismos botones, tablas y diálogos, cada uno con estilos un poco distintos y huecos de accesibilidad.",
+      },
+      role: {
+        en: "I designed, built and maintain it, and I use it in my own apps, including this portfolio.",
+        es: "La diseñé, la construí y la mantengo, y la uso en mis propias apps, incluido este portfolio.",
+      },
+      solution: {
+        en: "Around forty typed components (forms, tables with sorting, dialogs, drawers, toasts, date pickers) that share one set of design tokens and follow the system theme or a forced one.",
+        es: "Unos cuarenta componentes tipados (formularios, tablas con orden, diálogos, paneles laterales, notificaciones, selectores de fecha) que comparten un solo set de tokens y siguen el tema del sistema o uno forzado.",
+      },
+      decisions: {
+        en: [
+          "Accessible by default: labelled fields, keyboard navigation and focus management. The test suite checks WCAG AA contrast for every color pair in both themes.",
+          "Every color is declared once with CSS light-dark(), so light and dark mode come from a single source.",
+          "No runtime styling library: CSS Modules and CSS variables, about 3.7 kB of JS and 2 kB of CSS gzipped.",
+          "It ships an llms.txt with the catalog of components and props, so AI assistants use it correctly.",
+        ],
+        es: [
+          "Accesible por defecto: campos con etiqueta, navegación con teclado y manejo del foco. Los tests verifican el contraste WCAG AA de cada par de colores en ambos temas.",
+          "Cada color se declara una sola vez con CSS light-dark(), así el modo claro y el oscuro salen de una única fuente.",
+          "Sin librería de estilos en runtime: CSS Modules y variables CSS, unos 3,7 kB de JS y 2 kB de CSS comprimidos.",
+          "Incluye un llms.txt con el catálogo de componentes y props, para que los asistentes de IA la usen bien.",
+        ],
+      },
+    },
+    screenshots: [],
+  },
   {
     slug: "facturador-rcel",
     title: "Facturador RCEL",

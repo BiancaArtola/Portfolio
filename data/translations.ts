@@ -23,6 +23,7 @@ export interface Translations {
     viewCaseStudy: string;
     privateRepo: string;
     viewCode: string;
+    viewPackage: string;
     backToProjects: string;
   };
   caseStudy: {
@@ -88,6 +89,7 @@ export const translations: Record<Language, Translations> = {
       viewCaseStudy: "Read the case study",
       privateRepo: "Private repository",
       viewCode: "View code",
+      viewPackage: "View on npm",
       backToProjects: "Back to projects",
     },
     caseStudy: {
@@ -167,6 +169,7 @@ export const translations: Record<Language, Translations> = {
       viewCaseStudy: "Leer el caso de estudio",
       privateRepo: "Repositorio privado",
       viewCode: "Ver código",
+      viewPackage: "Ver en npm",
       backToProjects: "Volver a proyectos",
     },
     caseStudy: {
