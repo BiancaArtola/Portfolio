@@ -47,6 +47,14 @@ const ProjectPage = ({ slug }: ProjectPageProps) => {
             <Icon name="lock" size={16} /> {t.projects.privateRepo}
           </span>
         )}
+        {project.npmLink && (
+          <>
+            {" · "}
+            <a href={project.npmLink} target="_blank" rel="noopener noreferrer">
+              {t.projects.viewPackage}
+            </a>
+          </>
+        )}
       </p>
 
       <h2>{t.caseStudy.problem}</h2>
